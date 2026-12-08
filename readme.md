@@ -1,16 +1,23 @@
-# Chatbot AI
+# Spring AI prompt engineering
 
-A Spring Boot conversational AI application with multimodal capabilities.
+A Spring Boot app with several endpoints showing what Spring AI can do with OpenAI.
 
-## Features
+## Endpoints
 
-- Natural language conversations
-- AI image generation
-- Multimodal interactions
-- Real-time streaming responses
+- Chat agent with a system prompt
+- Structured output: the answer is mapped directly to a Java object
+- Streaming responses
+- Multimodal: send a photo of an ID card and get its fields back as JSON
+- Image generation
 
-## Tech Stack
+## Stack
 
-- Java + Spring Boot
-- Spring AI
-- Maven
+Java, Spring Boot, Spring AI, OpenAI.
+
+## Run it
+
+Set your OpenAI key in `application.properties`, then:
+
+```bash
+./mvnw spring-boot:run
+```
